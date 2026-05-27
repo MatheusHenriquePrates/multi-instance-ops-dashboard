@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "status": "open", "count": 42 },
+    { "status": "in_progress", "count": 17 },
+    { "status": "resolved", "count": 128 },
+    { "status": "closed", "count": 96 }
+  ],
+  "total": 283
+}

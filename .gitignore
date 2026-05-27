@@ -1,0 +1,26 @@
+node_modules/
+.next/
+.turbo/
+dist/
+build/
+*.tsbuildinfo
+*.bkp
+*.bak
+*.backup
+*.backup-*/
+
+# env
+.env
+.env.*
+!.env.example
+*.local
+
+# logs
+*.log
+logs/
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store

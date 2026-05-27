@@ -1,0 +1,7 @@
+packages:
+  - "packages/*"
+
+allowBuilds:
+  - argon2
+  - esbuild
+  - sharp

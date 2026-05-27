@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "priority": "low", "count": 88 },
+    { "priority": "normal", "count": 146 },
+    { "priority": "high", "count": 39 },
+    { "priority": "urgent", "count": 10 }
+  ],
+  "total": 283
+}

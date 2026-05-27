@@ -1,0 +1,26 @@
+{
+  "name": "multi-instance-ops-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-instance executive operations dashboard template (Fastify BFF + Next.js + Drizzle + Recharts).",
+  "author": "Matheus Henrique Prates Santos",
+  "license": "MIT",
+  "scripts": {
+    "dev:bff": "pnpm --filter api-bff dev",
+    "dev:source": "pnpm --filter api-source dev",
+    "dev:web": "pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
+  },
+  "packageManager": "pnpm@11.0.8",
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "typescript": "^5.6.0"
+  }
+}
